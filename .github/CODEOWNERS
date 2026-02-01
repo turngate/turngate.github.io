@@ -1,0 +1,10 @@
+# CODEOWNERS file for turngate.github.io
+# This file defines who owns code in this repository
+
+# Default owners for all files
+* @turngate/front-end
+
+# Infrastructure and CI/CD (if applicable)
+/.github/ @turngate/infrastructure
+*.yaml @turngate/infrastructure
+*.yml @turngate/infrastructure
